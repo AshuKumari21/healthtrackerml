@@ -33,6 +33,8 @@ FLASK_SECRET_KEY=any-random-long-string
 2. Start the FastAPI backend: `python api/main.py`
 3. Start the Dash dashboard: `python dashboard/app.py`
 4. Open `http://127.0.0.1:8050` in your browser.
+![Uploading image.png…]()
+
 
 ## 🛠 Features
 - **Multi-Disease Analysis**: Diabetes, Heart, Stroke, Kidney, Liver, and more.
